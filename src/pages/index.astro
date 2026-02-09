@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import Nav from '../components/Nav.astro';
+import Hero from '../components/Hero.astro';
+import Features from '../components/Features.astro';
+import AppShowcase from '../components/AppShowcase.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Base>
+  <Nav />
+
+  <main class="relative z-10">
+    <Hero />
+
+    <!-- Glow separator -->
+    <div class="glow-rule mx-auto max-w-4xl"></div>
+
+    <Features />
+
+    <!-- Glow separator -->
+    <div class="glow-rule mx-auto max-w-4xl"></div>
+
+    <AppShowcase />
+  </main>
+
+  <Footer />
+</Base>
